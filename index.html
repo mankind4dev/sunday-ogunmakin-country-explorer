@@ -1,0 +1,85 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Country Assessment</title>
+  </head>
+  <body>
+    <main>
+      <section>
+        <nav>
+          <img src="./images/mankind4devhttp.png" alt="logo" />
+          
+          <ul class="">
+            <li><a href="#">Countries</a></li>
+            <li><a href="#">Region</a></li>
+          </ul>
+          <button id="darkToggle">Dark Mode</button>
+        </nav>
+      </section>
+      <div class="catModal"></div>
+      <div class="container">
+        <section class="heroSection" id="heroSectionMovie">
+          <div class="heroSectionCard">
+            <img src="./images/country.jpg" alt="country" id="countryImage" />
+            <div class="head">
+              <h2 class="title" id="heroSectionTitleMovie">Countries</h2>
+              <button type="button" class="headBtn" id="heroSectionWatchMovie">
+                Get Started
+              </button>
+              <div class="searchArea">
+                <div class="searchInput" id="searchInput">
+                  <button
+                    class="searchIcon"
+                    id="searchIcon"
+                    aria-label="Search button"
+                  >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                  </button>
+                  <input
+                    id="countrySearch"
+                    type="search"
+                    class="searchInputSearch"
+                    placeholder="Search for country..."
+                    aria-label="Search countries"
+                  />
+                  <select id="regionFilter" aria-label="Filter by region">
+                    <option value="">All regions</option>
+                  </select>
+                  <button id="sortPopBtn" title="Sort by population">
+                    Sort: population ↓
+                  </button>
+                  <button id="clearFavorites" title="Clear favorites">
+                    Clear
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="trending">
+           
+          <div class="boxes" id="countryList"></div>
+          <div id="statusMessage" style="padding: 12px"></div>
+          <div class="btn">
+            <button id="previousPage">Previous Page</button>
+            <button id="nextPage">Next Page</button>
+          </div>
+        </section>
+
+        <div id="modalRoot"></div>
+      </div>
+    </main>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
